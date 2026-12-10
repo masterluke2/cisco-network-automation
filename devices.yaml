@@ -1,0 +1,17 @@
+devices:
+  - name: R1
+    host: 192.168.56.21
+    device_type: cisco_ios
+    username: admin
+    loopback_ip: 10.100.0.1
+
+  - name: R2
+    host: 192.168.56.22
+    device_type: cisco_ios
+    username: admin
+    loopback_ip: 10.100.0.2
+
+  - name: SW1
+    host: 192.168.56.23
+    device_type: cisco_ios
+    username: admin
